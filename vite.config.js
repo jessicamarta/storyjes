@@ -1,6 +1,6 @@
 // vite.config.js
 export default {
-  base: "/storyapppembenaranjessica/",
+  base: "/storyjes/",
   build: {
     outDir: "dist",
     assetsDir: "assets",
